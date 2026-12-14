@@ -1,0 +1,10 @@
+[
+ {"scene":"title","pre":0.6,"lines":[["New Neighbors. A seating chart for every week of the unit, planned so each student sits with as many different classmates as possible.",1.0]]},
+ {"scene":"problem","pre":0.3,"lines":[["Teachers reshuffle seats so students work with new people.",0.35],["But a random shuffle repeats. The same kids end up together again, and some pairs never meet at all.",0.35],["And the shuffle doesn't know who has to be kept apart, or who needs the front row.",0.9]]},
+ {"scene":"setup","pre":0.3,"lines":[["You type the class list, the seats per table, and how many weeks.",0.3],["Then the rules: pairs to keep apart, and students who need a front table.",0.8]]},
+ {"scene":"score","pre":0.3,"lines":[["For this class of twenty four, at tables of four for six weeks, the plan reaches almost every pairing those weeks allow.",0.35],["A plain weekly shuffle of the same class gets far fewer. And there are no rule breaks.",0.9]]},
+ {"scene":"weeks","pre":0.3,"lines":[["Each week gets its own chart, with the front of the room at the top.",0.35],["The word again, in red, marks a tablemate someone already had.",0.9]]},
+ {"scene":"student","pre":0.3,"lines":[["Click a student to follow them. You see their tablemates every week, and who they haven't sat with yet.",0.35],["The grid shows every pair in the class. Dark means once. Red means twice.",0.9]]},
+ {"scene":"how","pre":0.3,"lines":[["How it works. Each week starts from a balanced random deal, improved by simulated annealing over seat swaps.",0.3],["Then a second pass looks at the whole term at once, so an early week can make room for a later one.",0.3],["Rule breaks cost far more than any repeat, so they come out first.",0.3],["It runs in the browser with React and TypeScript. Nothing is uploaded.",0.9]]},
+ {"scene":"end","pre":0.3,"lines":[["Print a week, copy it, or download every week as a spreadsheet.",0.35],["New Neighbors. Made by Aayush Shah with the assistance of Claude Code.",1.2]]}
+]
